@@ -21,7 +21,7 @@ export default async function Home({ params: { locale: l } }: { params: { locale
         <div className="wrap grid items-center gap-8 md:grid-cols-[1.05fr_1fr]">
           <div>
             <h1>{d.heroTitle}</h1>
-            <p className="max-w-[34em] text-lg text-slate-300">{d.heroText}</p>
+            <p className="max-w-[34em] text-lg text-slate-300">{d.heroText} {tr(c.address, l)}.</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href={`/${l}/courses`} className="btn">{d.ctaChoose}</Link>
               <Link href={`/${l}/contacts#apply`} className="btn-ghost">{d.ctaTrial}</Link>
