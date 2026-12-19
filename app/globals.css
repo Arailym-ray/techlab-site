@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --font-head: 'Unbounded'; --font-body: 'Manrope'; }
+html { scroll-padding-top: 84px; }
+body { @apply bg-mist text-navy font-body antialiased; overflow-x: clip; }
+h1, h2, h3 { @apply font-head font-bold; line-height: 1.1; }
+h1 { font-size: clamp(30px, 4.6vw, 50px); }
+h2 { font-size: clamp(26px, 3.2vw, 38px); }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-site px-4 sm:px-[5vw] xl:px-0; }
+  .band { @apply py-10 md:py-16; }
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-sun px-5 font-bold text-navy no-underline transition hover:brightness-95 disabled:opacity-60; }
+  .btn-ghost { @apply inline-flex min-h-[48px] items-center justify-center rounded-xl px-5 font-bold no-underline ring-2 ring-inset ring-current; }
+  .btn-teal { @apply btn bg-teal text-white; }
+  .card { @apply flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white; }
+  .tag { @apply inline-block rounded-full bg-teal/10 px-2.5 py-0.5 text-[13px] font-bold text-[#00636a]; }
+  .tag-sun { @apply rounded-full bg-sun px-2.5 py-0.5 text-[13px] font-bold text-navy; }
+  .field { @apply grid gap-1 text-sm font-bold; }
+  .input { @apply min-h-[46px] w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-base font-normal text-navy; }
+  .pagehead { @apply bg-navy text-white; }
+  .muted { @apply text-slate-600; }
+  .note { @apply text-[13px] text-slate-500; }
+}
+:focus-visible { outline: 3px solid #FFC400; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
